@@ -1,5 +1,0 @@
-streamlit
-ai-edge-litert
-numpy
-pandas
-Pillow
