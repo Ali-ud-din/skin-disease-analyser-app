@@ -1,6 +1,0 @@
-streamlit
-tensorflow
-keras>=3.15
-Pillow
-numpy
-pandas
