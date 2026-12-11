@@ -40,7 +40,7 @@ CLASS_NAMES = [
     "Tinea Ringworm Candidiasis and other Fungal Infections",
     "Warts Molluscum and other Viral Infections",
 ]
-SHORT = ["Acne & Rosacea", "Malignant Lesions", "Pigmentation Disorders", "Fungal Infections", "Viral Infections"]
+SHORT = ["Acne & Rosacea", "Actinic Keratosis, Basal Cell Carcinoma and other Malignant Lesions", "Light Diseases and Disorders of Pigmentation", "Tinea, Ringworm, Candidiasis and other Fungal Infections", "Warts, Molluscum and other Viral Infections"]
 ICONS = ["🧴", "⚠️", "⚪", "🍄", "🦠"]
 MALIGNANT_IDX = 1
 TYPES = ["jpg", "jpeg", "png", "webp"]
