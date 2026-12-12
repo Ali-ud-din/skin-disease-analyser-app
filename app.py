@@ -25,7 +25,7 @@ MODEL_PATH = HERE / "skin_model_3class.tflite"
 #   "rescale"   -> pixels in [0, 1]
 #   "raw"       -> pixels left as 0-255  (this model)
 PREPROCESS_MODE = "raw"
-DATASET_URL = "https://data.mendeley.com/datasets/zr7vgbcyr2/1"  # PAD-UFES-20
+DATASET_URL = "https://drive.google.com/file/d/1tXMpT2mDaJ6vWqlu4CT0tQ2DYd2Cyj6_/view?usp=sharing"  # PAD-UFES-20
 COLAB_URL = "https://colab.research.google.com/drive/1UJ5Vl0mVTaaE9zQaN-my46H-6dvf3B1E?usp=sharing"
 GITHUB_URL = "https://github.com/Ali-ud-din/skin-disease-analyser-app"
 LIVE_URL = "https://skin-disease-analyser-app.streamlit.app/"
