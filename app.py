@@ -340,7 +340,7 @@ with st.sidebar:
     st.markdown(f'<div class="sb-cfg">'
                 f'• <b>Architecture:</b> EfficientNetV2-S<br>'
                 f'• <b>Framework:</b> TensorFlow Lite<br>'
-                f'• <b>Classes:</b> {len(CLASS_NAMES)} 1,324images<br>'
+                f'• <b>Classes:</b> {len(CLASS_NAMES)} ,contains 1,324images<br>'
                 f'• <b>Input Processing:</b> {SIZE} × {SIZE}<br>'
                 f'• <b>Preprocessing:</b> built into model (raw 0-255)<br>'
                 f'• <b>Optimization:</b> quantized, {MODEL_MB:.0f} MB</div>', unsafe_allow_html=True)
